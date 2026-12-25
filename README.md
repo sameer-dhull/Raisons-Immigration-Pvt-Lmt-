@@ -1,14 +1,13 @@
 <html>
 <body>
-<h1>## Why work with CodeSite Lab?
+<h1>Hi Raisons Immigration Team,
 
-- Get a website that makes it easy for customers to find
-  your services and contact you.
-- Keep your Google Business Profile updated with your
-  hours, location, photos and services.
-- Stay active on social media with regular posts.
-- Choose weekly or monthly support based on your needs.
-- Know the cost and what's included before work starts.
-- Keep ownership of your website and business accounts.</h1>
+I’d like to help improve your online presence with a mobile-friendly website, an updated Google Business Profile, and regular social media content.
+
+The website could showcase your immigration services, FAQs, and a simple consultation enquiry form. I can also handle page updates and social media management on a monthly basis.
+
+My proposed pricing is ₹12,000 for the website and Google listing setup, followed by ₹5,000 per month for website updates, listing management, and 8 social media posts. Domain, hosting, and ad spend would be separate.
+
+I can share a demo homepage so you can see the design before deciding.</h1>
 </body>
 </html>
