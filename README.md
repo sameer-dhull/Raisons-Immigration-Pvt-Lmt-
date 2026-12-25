@@ -1,13 +1,17 @@
 <html>
 <body>
-<h1>Hi Raisons Immigration Team,
+<h1>students and travellers explore study and tourist visa options.
 
-I’d like to help improve your online presence with a mobile-friendly website, an updated Google Business Profile, and regular social media content.
+## Website features
+- Study visa and tourist visa service pages
+- Consultation enquiry form
+- FAQs for students and travellers
+- Mobile-friendly layout
+- Contact and social media links
 
-The website could showcase your immigration services, FAQs, and a simple consultation enquiry form. I can also handle page updates and social media management on a monthly basis.
-
-My proposed pricing is ₹12,000 for the website and Google listing setup, followed by ₹5,000 per month for website updates, listing management, and 8 social media posts. Domain, hosting, and ad spend would be separate.
-
-I can share a demo homepage so you can see the design before deciding.</h1>
+## Project status
+This is an independent demo project, not the company's
+official website. Content and contact details are subject
+to approval by Raisons Immigration.</h1>
 </body>
 </html>
